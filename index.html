@@ -37,8 +37,10 @@
     border-bottom:1px solid rgba(255,255,255,.08);
   }
   .nav-row{display:flex; align-items:center; justify-content:space-between; gap:16px; padding-block:14px}
-  .wordmark{font-family:Cambria,Georgia,serif; font-weight:700; font-size:20px; color:#fff; letter-spacing:.01em}
+  .wordmark{font-family:Cambria,Georgia,serif; font-weight:700; font-size:20px; color:#fff; letter-spacing:.01em; text-decoration:none; cursor:pointer}
+  .wordmark:hover, .wordmark:visited{color:#fff}
   .wordmark span{color:var(--accent)}
+  html{scroll-behavior:smooth}
   nav.links{display:flex; gap:26px; align-items:center}
   nav.links a{color:#cfe1e6; text-decoration:none; font-size:14.5px}
   nav.links a:hover{color:#fff}
@@ -121,10 +123,10 @@
   .rung .n{font-family:Cambria,Georgia,serif; font-size:24px; font-weight:700}
   .rung h3{font-size:17px; margin-top:10px}
   .rung p{font-size:14px; color:#e8f0f2; margin-top:8px}
-  .rung:nth-child(1){height:190px}
-  .rung:nth-child(2){height:230px}
-  .rung:nth-child(3){background:var(--teal); height:270px}
-  .rung:nth-child(4){background:var(--accent); height:310px}
+  .rung:nth-child(1){min-height:190px}
+  .rung:nth-child(2){min-height:250px}
+  .rung:nth-child(3){background:var(--teal); min-height:270px}
+  .rung:nth-child(4){background:var(--accent); min-height:310px}
   @media (max-width:760px){ .rung, .rung:nth-child(1), .rung:nth-child(2), .rung:nth-child(3), .rung:nth-child(4){height:auto} }
 
   /* quiz */
@@ -243,7 +245,7 @@
 
 <header class="nav">
   <div class="wrap nav-row">
-    <div class="wordmark">Enfoca<span>data</span></div>
+    <a class="wordmark" href="#" aria-label="Ir arriba" data-goatcounter-click="nav-logo">Enfoca<span>data</span></a>
     <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
       <svg id="nav-toggle-icon"><use href="#i-menu"></use></svg>
     </button>
